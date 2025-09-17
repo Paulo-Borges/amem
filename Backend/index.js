@@ -3,11 +3,11 @@ import express from "express";
 const app = express();
 const port = 3000;
 
-app.get("/", (req, res) => {
+app.get("/projeto", (req, res) => {
   res.send("Rota Inicial!");
 });
 
-app.get("/user", (req, res) => {
+app.get("/usuario", (req, res) => {
   res.send("Rota user!");
 });
 
